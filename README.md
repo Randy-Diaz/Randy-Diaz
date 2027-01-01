@@ -6,7 +6,7 @@ Welcome to my personal portfolio. I hold a Master's in Cybersecurity and bring h
 
 ## ⚠️ Vulnerability Management Projects
 
-- [Vulnerability Management Program Implementation](https://github.com/Randy-Diaz/Randy-Diaz)
+- [Vulnerability Management Program Implementation](https://github.com/Randy-Diaz/vulnerability-management-program)
 - [Programmatic Vulnerability Remediations (PowerShell, Bash, and Shell Commands)](https://github.com/Randy-Diaz/Randy-Diaz)
 
 ## 🚨 Threat Hunting and Security Operations
